@@ -1,0 +1,2 @@
+VERSION=8.1
+URL=https://github.com/coder3323343242432423/JunoDark/releases
